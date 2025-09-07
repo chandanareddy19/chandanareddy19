@@ -1,5 +1,5 @@
 # 💫 About Me:
-Hello there! My name is P.V Chandana Reddy
+Hello there! My name is P.V Chandana 
 
 
 <P>I'm a Java and backend developer with a passion for building scalable and secure applications. I have strong knowledge of Spring Boot and Spring Security, and experience with RESTful APIs, database integration, and basic frontend technologies. I enjoy learning new tools and continuously improving my development skills.</P>
